@@ -1,0 +1,169 @@
+# class bikes:
+#     def __init__(self,name,cc,m,cost):
+#         self.name=name
+#         self.cc=cc
+#         self.m=m
+#         self.cost=cost
+#     def performance(self):
+#         print("abt bikes:",self.name,self.cc,self.m,self.cost)
+# gt=bikes("GT",650,12,4)
+# duke=bikes("duke",390,30,2)
+# gt.performance()
+# duke.performance()
+
+# class bikes:
+#     def perf(self):
+#         print("gt", "650cc", 15, 4)
+# gt = bikes()
+# duke = bikes()
+# gt.perf()
+# duke.perf()
+
+# class cars:
+#     wheels = 4
+#     def _init_(self, mil, car):
+#         self.mil = mil
+#         self.car = car
+#     def get_mil(self):
+#         return c1.mil
+#     def set_mil(self):
+#         c1.mil = 12
+#     def info():
+#         print("hi hello")
+#     def infor(cls):
+#         return cls.wheels
+# print(cars.info())
+# c1 = cars(10, "BMW")
+# c2 = cars(15, "audi")
+# c1.wheels = 9
+# print(c1.mil)
+# print(c1.wheels)
+# print(c2.wheels)
+# print(c1.get_mil())
+# print(c1.get_mil())
+# print(c1.mil)
+
+# class pycharm:
+#     def execute(self):
+#         print("compiling")
+#         print("running")
+# class myeditor:
+#     def execute(self):
+#         print("debugging")
+#         print("printing error")
+#         print("compiling")
+#         print("running")
+# class laptop:
+#     def code(self, ide):
+#         ide.execute()
+# ide = pycharm()
+# lap1 = laptop()
+# lap1.code(ide)
+
+# class student:
+#     def __gt__(sself,other):
+#         return True
+#         else:
+#             return False
+# s1=student(59,65)
+# s2=student(67,85)
+# s=s1+s2
+# print(s3.m1)
+# print(s3.m2)
+# if s1>s2:
+#     print("s1 is having more marks then s2")
+# else:
+#     print("s2 having more marks then s1")
+
+# class math:
+#     def add(self, a=0, b=0, c=0):
+#         return a + b + c
+# m = math()
+# print(m.add(1, 2))
+# print(m.add(1, 2, 3))
+# print(m.add())
+
+# class Animal:
+#     def sound(self):
+#         return "Animals make different sounds"
+# class Dog(Animal):
+#     def sound(self):
+#         return "dog barks"
+# d=Dog()
+# print(d.sound())
+
+# class Animal:
+#     def sound(self):
+#         return "Animals make different sounds"
+# class Dog(Animal):
+#     def s(self):
+#         return "dog barks"
+# d=Dog()
+# print(d.sound())
+# print(d.s())
+
+# multiple
+# class engine:
+#     def engine_info(self):
+#         return "this is an engine"
+# class wheels:
+#     def wheels_info(self):
+#         return "car has 4 wheels"
+# class car(engine,wheels):
+#     def car_info(self):
+#         return "this a car"
+# c=car()
+# print(c.engine_info())
+# print(c.wheels_info())
+# print(c.car_info())
+
+# multilevel inheritance
+# class Animal:
+#     def species(self):
+#         "this is an animal"
+# class Mammal(Animal):
+#     def category(self):
+#         return "humans can speak"
+# class Human(Mammal):
+#     def speak(Self):
+#         return "hums can speak"
+# h=Human()
+# print(h.species())
+# print(h.category())
+# print(h.speak())
+
+# hierchical inheritance
+# class vehicle:
+#     def fuel_type(self):
+#         return "vehicles can use petrol,disel and LPG"
+# class car(vehicle):
+#     def type(self):
+#         return "car is a 4-wheeler"
+# class bike(vehicle):
+#     def type(self):
+#         return "bike is a 2 wheeler"
+# c=car()
+# b=bike()
+# print(c.fuel_type())
+# print(c.type())
+# print(b.type())
+
+# hybrid inheritance
+# class A:
+#     def display(self):
+#         print("display from A class")
+# class B:
+#     def display(self):
+#         print("display from B class")
+# class C:
+#     def show(self):
+#         print("hi from c class")
+# class D(B,C):
+#     def display(self):
+#         print("display from D class")
+# d1=D()
+# d1.display()
+# d1.show()
+# print(D.mro())
+
+# 
